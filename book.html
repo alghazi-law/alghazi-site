@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Booking page — demo">صفحة الحجز — نموذج تجريبي</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="احجز استشارة قانونية قصيرة مدتها ١٣ دقيقة مع المحامي محمد بن غازي السليماني في الطائف، عبر قوقل ميت أو الهاتف، بخطوات بسيطة وبيانات سرّية.">
+<meta name="theme-color" content="#f4efe3">
+<link rel="icon" href="/assets/img/favicon-256.png" type="image/png" sizes="256x256">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مكتب المحامي محمد بن غازي السليماني">
+<meta property="og:title" content="احجز استشارتك مع المحامي محمد بن غازي السليماني">
+<meta property="og:description" content="استشارة قانونية قصيرة مدتها ١٣ دقيقة في الطائف، عبر قوقل ميت أو الهاتف، بخطوات بسيطة وبيانات سرّية.">
+<meta property="og:image" content="https://alghazi.sa/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/almarai-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/book/style.css">
+<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/book-skin.css">
+<link rel="stylesheet" href="/assets/css/motion.css">
+<script src="/assets/js/motion.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LegalService","name":"مكتب المحامي محمد بن غازي السليماني","alternateName":"Office of Attorney Mohammed G. Al-Sulimani","description":"مكتب محاماة مرخّص في الطائف يقدّم استشارة قانونية قصيرة عبر قوقل ميت أو الهاتف.","identifier":"47749","knowsLanguage":["ar","en"],"areaServed":"Taif","address":{"@type":"PostalAddress","streetAddress":"8833 Airport Street, Jabrah District","addressLocality":"Taif","postalCode":"26523","addressCountry":"SA"}}
+</script>
+</head>
+<body class="bookpage">
+<a class="skip" href="#journey" data-en="Skip to the booking steps">تخطَّ إلى خطوات الحجز</a>
+<header class="bar">
+  <div class="wrap bar__in">
+    <a class="brand" href="/"><img src="/assets/img/logo-symbol.webp" alt="" width="23" height="28"><span data-en="Al-Ghazi Legal Group">مجموعة الغازي القانونية</span></a>
+    <nav class="nav" id="nav" aria-label="القائمة" data-en-aria-label="Main">
+      <a href="/practice-areas/" data-en="Services">الخدمات</a>
+      <a href="/about/" data-en="About">من نحن</a>
+      <a href="/contact/" data-en="Visit">الزيارة</a>
+      <button class="lang" id="langToggle" type="button" data-en="العربية">English</button>
+    </nav>
+    <div class="progress" id="progress" aria-live="polite"></div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="القائمة" data-en-aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 6h14M2 12h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="progress-track" aria-hidden="true"><span id="progressFill"></span></div>
+</header>
+<div class="demo-banner" data-en="Demo — please use test data only">نموذج تجريبي — استخدم بيانات تجريبية فقط</div>
+
+<main id="journey">
+  <h1 class="sr-only" data-en="Book a short legal consultation with Attorney Mohammed G. Al-Sulimani in Taif">احجز استشارة قانونية قصيرة مع المحامي محمد بن غازي السليماني في الطائف</h1>
+
+  <!-- نبذة تعريفية: اكتب النص داخل الفقرة الفارغة أدناه -->
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <h2 id="aboutTitle" data-en="About us">نبذة تعريفية</h2>
+    <p class="about-text" id="aboutText" data-en="The Office of Attorney Mohammed G. Al-Sulimani is a licensed law office in Taif. Before any detailed work, we offer a short 13-minute consultation, by Google Meet or phone, so you can explain your case and learn the right next step. You choose the time that suits you, and the booking is confirmed with a refundable fee. Your information is used only to prepare for your meeting.">مكتب المحامي محمد بن غازي السليماني مكتب محاماة مرخّص في الطائف. قبل أي عمل تفصيلي، نقدّم لك استشارة قصيرة مدتها ١٣ دقيقة، عبر قوقل ميت أو الهاتف، لتعرض قضيتك وتعرف الخطوة المناسبة. تختار الوقت الذي يناسبك، ويُثبَّت الحجز برسم مسترد. ولا تُستخدم بياناتك إلا للتحضير للقائك.</p>
+    <ul class="facts">
+      <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b data-en="13 minutes">١٣ دقيقة</b><span data-en="Consultation length">مدة الاستشارة</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg></span><b data-en="Google Meet or phone">قوقل ميت أو الهاتف</b><span data-en="How we meet">طريقة اللقاء</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></span><b data-en="100 SAR, refundable">١٠٠ ريال مسترد</b><span data-en="Booking confirmation fee">رسم تأكيد الحجز</span></li>
+    </ul>
+  </section>
+
+  <!-- كيف يعمل الحجز -->
+  <section class="how" id="how" aria-labelledby="howTitle">
+    <p class="eyebrow dark" data-en="How it works">كيف يعمل</p>
+    <h2 id="howTitle" data-en="Four simple steps to your consultation">أربع خطوات بسيطة إلى استشارتك</h2>
+    <ol class="how-steps">
+      <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></span><b data-en="Your details">بياناتك</b><span data-en="Enter your name and mobile, and confirm with a code.">كتابة الاسم والجوال، وتأكيدهما برمز التحقق.</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><b data-en="Your case">قضيتك</b><span data-en="Describe it in writing or by voice, and attach your documents.">شرحها كتابةً أو بالصوت، وإرفاق المستندات.</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><b data-en="Your appointment">موعدك</b><span data-en="Pick the time that suits you from the calendar or the list.">اختيار الوقت المناسب من التقويم أو من القائمة.</span></li>
+      <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.4 8.4-8 9-4.6-.6-8-4-8-9V6z"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></span><b data-en="Confirmation">التأكيد</b><span data-en="Pay the refundable confirmation fee, and get ready for your meeting.">دفع رسم التأكيد المسترد، والاستعداد للقاء.</span></li>
+    </ol>
+  </section>
+
+  <!-- 1. الافتتاح -->
+  <section class="station" data-step="1" data-title="الافتتاح">
+    <span class="hero-spot" aria-hidden="true"></span>
+    <img class="hero-logo" src="/assets/img/logo-symbol.webp" alt="" width="82" height="100">
+    <p class="eyebrow" data-en="Licensed law office · Taif">مكتب محاماة مرخّص · الطائف</p>
+    <h2 data-en="In the name of God, the Most Gracious, the Most Merciful">بسم الله الرحمن الرحيم</h2>
+    <p class="lead" data-en="For truth there is a path; for trust, a covenant.">للحق طريق، وللثقة عهد.</p>
+    <p data-en="Short steps that open one after another, until you reach a meeting with the lawyer well prepared.">خطوات قصيرة تُفتح واحدة بعد واحدة، حتى تصل إلى لقاء مع المحامي وأنت مستعد.</p>
+    <div class="cta-row">
+      <button class="next" data-unlock="2" data-en="Start">ابدأ</button>
+      <a class="cta-ghost" href="#about" data-en="About the office">تعرّف على المكتب</a>
+    </div>
+    <a class="scroll-cue" href="#about" aria-label="Scroll down" data-en-aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- 2. فيديو الترحيب -->
+  <section class="station locked" data-step="2" data-title="الترحيب">
+    <h2 data-en="Welcome">مرحباً بك</h2>
+    <div class="video-box">
+      <video id="welcomeVideo" controls playsinline preload="metadata" poster="/assets/video/welcome-poster-ar.jpg" src="/assets/video/welcome-ar.mp4"></video>
+      <a class="video-open" id="welcomeOpen" href="/assets/video/welcome-ar.mp4" target="_blank" rel="noopener" hidden data-en="Video not playing? Open it here">لا يعمل الفيديو؟ افتحه من هنا</a>
+    </div>
+    <button type="button" class="terms-btn" id="termsBtn" aria-haspopup="dialog" data-en="Terms and policy">الشروط والسياسة</button>
+    <p class="hint" data-en="The next button unlocks when the video ends.">يُفتح الزر التالي بعد انتهاء الفيديو.</p>
+    <button class="next" data-unlock="3" disabled data-needs-video data-en="Next">التالي</button>
+  </section>
+
+  <!-- 3. البيانات -->
+  <section class="station locked" data-step="3" data-title="البيانات">
+    <h2 data-en="Your details">بياناتك</h2>
+    <form id="dataForm" novalidate>
+      <label><span data-en="Full name (four names)">الاسم الرباعي</span> <input name="fullname" required autocomplete="name" placeholder="مثال: محمد بن عبدالله بن أحمد العتيبي" data-en-placeholder="e.g. Mohammed bin Abdullah bin Ahmed Al-Otaibi"></label>
+      <label><span data-en="Mobile">الجوال</span> <input name="mobile" inputmode="tel" required autocomplete="tel" placeholder="مثال: 05XXXXXXXX" data-en-placeholder="e.g. 05XXXXXXXX"></label>
+      <label><span data-en="Email">البريد الإلكتروني</span> <input name="email" type="email" required autocomplete="email" placeholder="مثال: name@example.com" data-en-placeholder="e.g. name@example.com"></label>
+      <div id="botCheck" hidden></div>
+      <button type="button" id="sendOtp" class="ghost" data-en="Send the code to my email">أرسل رمز التحقق إلى بريدي</button>
+      <label id="otpRow" hidden><span data-en="Verification code">رمز التحقق</span>
+        <input name="otp" inputmode="numeric" maxlength="6" placeholder="أدخل الرمز المكوّن من ٦ أرقام" data-en-placeholder="Enter the 6-digit code">
+      </label>
+      <p class="hint" id="otpDemo" hidden data-en="Demo: no message is sent; the code is 123456.">نموذج تجريبي: لا تُرسل رسالة، والرمز هو 123456.</p>
+      <label class="check"><input type="checkbox" name="company" id="isCompany"> <span data-en="I represent an organisation">أمثّل منشأة</span></label>
+      <div id="companyBox" hidden>
+        <label><span data-en="Company name">اسم الشركة</span> <input name="companyName" placeholder="مثال: شركة المثال للتجارة" data-en-placeholder="e.g. Example Trading Company"></label>
+        <label><span data-en="Commercial registration">السجل التجاري</span> <input name="cr" inputmode="numeric" placeholder="مثال: رقم السجل التجاري المكوّن من ١٠ أرقام" data-en-placeholder="e.g. the 10-digit commercial registration number"></label>
+      </div>
+      <div class="privacy" data-en="<strong>Privacy notice:</strong> we collect your data only to verify you, set your appointment and prepare the lawyer. Only the lawyer and his team see it. Booking records are deleted after 90 days, and you may ask to see, correct or delete your data at any time (details on the <a href='privacy.html'>privacy page</a>).">
+        <strong>إشعار الخصوصية:</strong> نجمع بياناتك للتحقق منك وتحديد موعدك وتهيئة المحامي فقط، ولا يطّلع عليها إلا المحامي وفريقه، وتُحذف سجلات الحجز بعد ٩٠ يوماً، ولك طلب الاطلاع على بياناتك أو تصحيحها أو حذفها في أي وقت (التفاصيل في <a href="/privacy/">صفحة الخصوصية</a>).
+      </div>
+      <label class="check consent">
+        <input type="checkbox" name="consent" required>
+        <span data-en="I have read the <a href='#terms'>privacy notice</a> and expressly agree to it.">قرأت <a href="#terms" id="termsLink">إشعار الخصوصية</a> وأوافق عليه صراحةً.</span>
+      </label>
+      <p class="error" id="formError" role="alert" hidden></p>
+      <button type="submit" class="next" data-en="Verify and continue">تحقّق وتابع</button>
+    </form>
+  </section>
+
+  <!-- 4. فيديو الشرح -->
+  <section class="station locked" data-step="4" data-title="الشرح">
+    <h2 data-en="How to benefit the most">كيف تستفيد أكبر استفادة</h2>
+    <div class="video-box">
+      <video id="explainerVideo" controls playsinline preload="metadata" poster="/assets/video/explainer-poster-ar.jpg" src="/assets/video/explainer-ar.mp4"></video>
+      <a class="video-open" id="explainerOpen" href="/assets/video/explainer-ar.mp4" target="_blank" rel="noopener" hidden data-en="Video not playing? Open it here">لا يعمل الفيديو؟ افتحه من هنا</a>
+      <p class="video-note" id="explainerNote" data-en="Press play. The next button opens when the video is almost over.">بعد تشغيل الفيديو يُفتح زر «التالي» عند اقتراب نهايته.</p>
+    </div>
+    <!-- نص أسفل الفيديو: اكتب النص داخل العنصر الفارغ أدناه -->
+    <div class="video-text" id="videoText"></div>
+    <button class="next" data-unlock="5" disabled data-needs-video data-en="Next">التالي</button>
+  </section>
+
+  <!-- 5. الموضوع -->
+  <section class="station locked" data-step="5" data-title="القضية">
+    <h2 data-en="The case">القضية</h2>
+    <form id="topicForm" novalidate>
+      <p class="q-title" data-en="Describing the case">شرح القضية</p>
+      <details class="guide" id="caseGuide">
+        <summary><span class="guide-title" data-en="Narration guidelines">إرشادات السرد</span><span class="guide-more" data-en="Read more">قراءة المزيد</span><span class="guide-less" data-en="Hide">إخفاء</span></summary>
+        <p class="guide-intro" data-en="To tell your case clearly, answer these five questions:">لرواية القضية بوضوح، هذه خمسة أسئلة:</p>
+        <ol class="guide-list">
+          <li data-en="<strong>Who?</strong> Who are the parties? (you, the other parties, any witnesses)"><strong>مَن؟</strong> من الأطراف في القضية؟ (أنت، والأطراف الأخرى، وأي شهود)</li>
+          <li data-en="<strong>What?</strong> What exactly happened, and what do you want?"><strong>ماذا؟</strong> ماذا حدث بالضبط؟ وماذا تريد؟</li>
+          <li data-en="<strong>When?</strong> When did it happen? Are there any important dates or deadlines?"><strong>متى؟</strong> متى وقع الأمر؟ وهل توجد مواعيد أو مهل مهمة؟</li>
+          <li data-en="<strong>Where?</strong> Where did it happen? Which entity or court is involved, if any?"><strong>أين؟</strong> أين حدث؟ وما الجهة أو المحكمة المعنية إن وُجدت؟</li>
+          <li data-en="<strong>Why?</strong> Why do you need the lawyer? What are you worried about or asking for?"><strong>لماذا؟</strong> لماذا تحتاج إلى المحامي؟ وما الذي تخشاه أو تطلبه؟</li>
+        </ol>
+        <p class="guide-tip" data-en="State the facts in the order they happened. Every detail helps the lawyer prepare.">ذكر الوقائع بالترتيب الذي حدثت به يفيد المحامي في الاستعداد، وكل تفصيل له قيمة.</p>
+      </details>
+      <div class="recorder" id="recDetails">
+        <p class="rec-title" data-en="Record your case in your own voice">تسجيل القضية بالصوت</p>
+        <div class="rec-bar">
+          <button type="button" class="rec-btn" aria-pressed="false" aria-label="ابدأ التسجيل">
+            <svg class="ic-mic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V22h2v-3.08A7 7 0 0 0 19 12h-2z"/></svg>
+            <svg class="ic-stop" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+          </button>
+          <div class="rec-info">
+            <span class="rec-status" role="status" aria-live="polite"></span>
+            <span class="rec-timer" aria-hidden="true" hidden>٠٠:٠٠</span>
+          </div>
+          <button type="button" class="rec-delete" hidden data-en="Delete">حذف</button>
+        </div>
+        <audio class="rec-audio" controls hidden></audio>
+        <p class="rec-note rec-ai-note" hidden data-en="Your voice is converted into text, and you can edit that text by typing.">يتحوّل صوتك إلى نص، وتستطيع تعديل النص بالكتابة.</p>
+        <p class="rec-note" data-en="When you stop, your voice is sent to be converted into text (up to 9 minutes). The recording itself reaches the office only when you press “Next”.">عند الإيقاف يُرسل صوتك لتحويله إلى نص (حتى ٩ دقائق). ولا يصل التسجيل نفسه إلى المكتب إلا عند الضغط على «التالي».</p>
+      </div>
+      <label><span data-en="Or write it here (either one is enough: voice or writing, or both)">أو كتابتها هنا (يكفي أحدهما: الصوت أو الكتابة، أو الاثنان معاً)</span>
+        <textarea name="details" rows="6" required placeholder="مثال: مَن الأطراف؟ ماذا حدث؟ متى؟ أين؟ ولماذا تحتاج إلى المحامي؟" data-en-placeholder="e.g. Who are the parties? What happened? When? Where? And why do you need the lawyer?"></textarea>
+      </label>
+
+      <div class="docs" id="docsBox">
+        <p class="q-title" data-en="Documents <small class='opt'>(optional)</small>">المستندات <small class="opt">(اختياري)</small></p>
+        <p class="hint" data-en="You can attach what supports your case: contracts, messages, receipts, photos.">يمكنك إرفاق ما يدعم قضيتك: عقود، رسائل، إيصالات، صور.</p>
+        <label class="file-btn">
+          <input type="file" id="docInput" class="visually-hidden" multiple accept=".pdf,.jpg,.jpeg,.png,.docx,application/pdf,image/jpeg,image/png,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+          <span data-en="+ Choose files">+ اختر الملفات</span>
+        </label>
+        <p class="hint" id="docLimits"></p>
+        <ul class="doc-list" id="docList"></ul>
+        <p class="hint" id="docSummary" role="status" aria-live="polite"></p>
+        <p class="error doc-error" id="docError" role="alert" hidden></p>
+        <p class="rec-note" data-en="The files are sent privately to the office only when you press “Next”, and are deleted after 90 days.">تُرسل الملفات إلى المكتب بشكل خاص عند الضغط على «التالي» فقط، وتُحذف بعد ٩٠ يوماً.</p>
+        <p class="hint" id="uploadStatus" role="status" aria-live="polite" hidden></p>
+      </div>
+
+      <p class="q-title" data-en="For our information: what did digital models (artificial intelligence) tell you?">للإفادة: ما قالته لك النماذج الرقمية (الذكاء الاصطناعي)؟</p>
+      <details class="guide" id="aiGuide">
+        <summary><span class="guide-title" data-en="Artificial intelligence guidelines">إرشادات الذكاء الاصطناعي</span><span class="guide-more" data-en="Read more">قراءة المزيد</span><span class="guide-less" data-en="Hide">إخفاء</span></summary>
+        <p class="guide-intro" data-en="If you used an AI tool, please tell us:">عند الاستعانة بأداة ذكاء اصطناعي، يفيدنا معرفة:</p>
+        <ol class="guide-list">
+          <li data-en="<strong>Your question:</strong> what did you ask it? A short summary is enough."><strong>السؤال:</strong> ماذا سألته؟ يكفي ملخّص قصير.</li>
+          <li data-en="<strong>Its answer:</strong> what did it answer? Summarise it, please do not paste the whole conversation."><strong>الإجابة:</strong> بماذا أجاب؟ يكفي ملخّصها، دون لصق المحادثة كاملة.</li>
+          <li data-en="<strong>When:</strong> roughly when did you ask it?"><strong>الوقت:</strong> متى سألته تقريباً؟</li>
+          <li data-en="<strong>Name:</strong> what is the name of the AI tool you used? (for example ChatGPT, Gemini or Claude)"><strong>الاسم:</strong> ما اسم أداة الذكاء الاصطناعي التي استعنت بها؟ (مثل ChatGPT أو Gemini أو Claude)</li>
+        </ol>
+      </details>
+      <div class="recorder" id="recAi">
+        <p class="rec-title" data-en="Answer by voice">الإجابة بالصوت</p>
+        <div class="rec-bar">
+          <button type="button" class="rec-btn" aria-pressed="false" aria-label="ابدأ التسجيل">
+            <svg class="ic-mic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V22h2v-3.08A7 7 0 0 0 19 12h-2z"/></svg>
+            <svg class="ic-stop" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+          </button>
+          <div class="rec-info">
+            <span class="rec-status" role="status" aria-live="polite"></span>
+            <span class="rec-timer" aria-hidden="true" hidden>٠٠:٠٠</span>
+          </div>
+          <button type="button" class="rec-delete" hidden data-en="Delete">حذف</button>
+        </div>
+        <audio class="rec-audio" controls hidden></audio>
+        <p class="rec-note rec-ai-note" hidden data-en="Your voice is converted into text, and you can edit that text by typing.">يتحوّل صوتك إلى نص، وتستطيع تعديل النص بالكتابة.</p>
+        <p class="rec-note" data-en="When you stop, your voice is sent to be converted into text (up to 9 minutes). The recording itself reaches the office only when you press “Next”.">عند الإيقاف يُرسل صوتك لتحويله إلى نص (حتى ٩ دقائق). ولا يصل التسجيل نفسه إلى المكتب إلا عند الضغط على «التالي».</p>
+      </div>
+      <label><span data-en="Or write your answer here">أو كتابة الإجابة هنا</span>
+        <textarea name="ai" rows="3" placeholder="إذا لم يُستخدم الذكاء الاصطناعي، تُسجّل القيمة 0" data-en-placeholder="If artificial intelligence was not used, the value 0 is recorded"></textarea>
+      </label>
+      <p class="q-title" data-en="What did the lawyer colleagues tell you?">ماذا قال لك الزملاء المحامين</p>
+      <div class="recorder" id="recColleagues">
+        <p class="rec-title" data-en="Answer by voice">الإجابة بالصوت</p>
+        <div class="rec-bar">
+          <button type="button" class="rec-btn" aria-pressed="false" aria-label="ابدأ التسجيل">
+            <svg class="ic-mic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V22h2v-3.08A7 7 0 0 0 19 12h-2z"/></svg>
+            <svg class="ic-stop" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+          </button>
+          <div class="rec-info">
+            <span class="rec-status" role="status" aria-live="polite"></span>
+            <span class="rec-timer" aria-hidden="true" hidden>٠٠:٠٠</span>
+          </div>
+          <button type="button" class="rec-delete" hidden data-en="Delete">حذف</button>
+        </div>
+        <audio class="rec-audio" controls hidden></audio>
+        <p class="rec-note rec-ai-note" hidden data-en="Your voice is converted into text, and you can edit that text by typing.">يتحوّل صوتك إلى نص، وتستطيع تعديل النص بالكتابة.</p>
+        <p class="rec-note" data-en="When you stop, your voice is sent to be converted into text (up to 9 minutes). The recording itself reaches the office only when you press “Next”.">عند الإيقاف يُرسل صوتك لتحويله إلى نص (حتى ٩ دقائق). ولا يصل التسجيل نفسه إلى المكتب إلا عند الضغط على «التالي».</p>
+      </div>
+      <label><span data-en="Or write your answer here">أو كتابة الإجابة هنا</span>
+        <textarea name="colleagues" rows="3"></textarea>
+      </label>
+      <p class="q-title" data-en="What do you hope the lawyer can do for you?">ما الذي تأمل أن يقدّمه لك المحامي؟</p>
+      <div class="recorder" id="recExpect">
+        <p class="rec-title" data-en="Answer by voice">الإجابة بالصوت</p>
+        <div class="rec-bar">
+          <button type="button" class="rec-btn" aria-pressed="false" aria-label="ابدأ التسجيل">
+            <svg class="ic-mic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V22h2v-3.08A7 7 0 0 0 19 12h-2z"/></svg>
+            <svg class="ic-stop" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+          </button>
+          <div class="rec-info">
+            <span class="rec-status" role="status" aria-live="polite"></span>
+            <span class="rec-timer" aria-hidden="true" hidden>٠٠:٠٠</span>
+          </div>
+          <button type="button" class="rec-delete" hidden data-en="Delete">حذف</button>
+        </div>
+        <audio class="rec-audio" controls hidden></audio>
+        <p class="rec-note rec-ai-note" hidden data-en="Your voice is converted into text, and you can edit that text by typing.">يتحوّل صوتك إلى نص، وتستطيع تعديل النص بالكتابة.</p>
+        <p class="rec-note" data-en="When you stop, your voice is sent to be converted into text (up to 9 minutes). The recording itself reaches the office only when you press “Next”.">عند الإيقاف يُرسل صوتك لتحويله إلى نص (حتى ٩ دقائق). ولا يصل التسجيل نفسه إلى المكتب إلا عند الضغط على «التالي».</p>
+      </div>
+      <label><span data-en="Or write your answer here">أو كتابة الإجابة هنا</span>
+        <textarea name="expect" rows="3"></textarea>
+      </label>
+      <label><span data-en="The other parties in the case">الأطراف الأخرى في القضية</span> <input name="other" required placeholder="مثال: اسم الشخص أو الشركة أو الجهة" data-en-placeholder="e.g. name of the person, company or entity"></label>
+      <p class="error" id="topicError" role="alert" hidden></p>
+      <button type="submit" class="next" data-en="Next">التالي</button>
+    </form>
+  </section>
+
+  <!-- 6. الموعد -->
+  <section class="station locked" data-step="6" data-title="الموعد">
+    <h2 data-en="Choosing the appointment">اختيار الموعد</h2>
+    <p class="hint" id="uploadStatus6" role="status" aria-live="polite" hidden></p>
+    <div class="choice" role="group" aria-label="طريقة اختيار الموعد" data-en-aria-label="How to choose the appointment">
+      <button type="button" class="choice-btn" id="modeCal" aria-pressed="true" data-en="By the calendar">عبر التقويم</button>
+      <button type="button" class="choice-btn" id="modeList" aria-pressed="false" data-en="From a list">من قائمة</button>
+    </div>
+
+    <div id="panelCal">
+      <p class="note" data-en="Open the calendar, pick a free time, and confirm it there, using the same mobile number you entered in “Your details”. If your appointment does not appear by itself, write it in the box below.">يُفتح التقويم ويُختار وقت متاح ويُؤكَّد هناك، مع كتابة رقم الجوال نفسه المُدخل في «بياناتك» في نموذج الحجز. وإن لم يظهر الموعد تلقائياً فيُكتب في الخانة أدناه.</p>
+      <iframe class="cal-frame" id="calFrame" title="تقويم الحجز" data-en-title="Booking calendar" src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0uVF5rd80rsap43gOaWZPyaETnRBOyDYSVPfXtsq8EbeIyzSBl63Im62AAPti1vW2DnpflRSN4?gv=true" loading="lazy"></iframe>
+      <a class="ghost cal-link" id="calLink" href="https://calendar.app.google/qUmruHZiysmeXDan8" target="_blank" rel="noopener" data-en="Calendar not showing? Open it in a new tab">لا يظهر التقويم؟ افتحه في نافذة جديدة</a>
+      <p class="hint" id="calFound" role="status" aria-live="polite" hidden data-en="We found your booking and filled in the time for you.">وجدنا حجزك وكتبنا الموعد تلقائياً.</p>
+      <label><span data-en="The time you booked">الموعد الذي حجزته</span>
+        <input type="text" id="slotInput" autocomplete="off" placeholder="مثال: الأحد ١٠:٠٠ ص" data-en-placeholder="Example: Sunday 10:00 AM">
+      </label>
+    </div>
+
+    <div id="panelList" hidden>
+      <label><span data-en="Available appointment">الموعد المتاح</span>
+        <select id="slotSelect"><option value="" selected disabled data-en="Choose a time…">اختر الوقت…</option></select>
+      </label>
+      <p class="hint" id="slotListMsg" role="status" aria-live="polite"></p>
+    </div>
+
+    <label><span data-en="Meeting">اللقاء</span>
+      <select id="channel"><option value="" selected disabled data-en="Choose the meeting type…">اختر نوع اللقاء…</option><option data-en="Google Meet">قوقل ميت</option><option data-en="Phone">الهاتف</option></select>
+    </label>
+    <p class="error" id="bookError" role="alert" hidden></p>
+    <button class="next" id="bookBtn" disabled data-en="Confirm appointment">تأكيد الموعد</button>
+  </section>
+
+  <!-- حجز موعدك الثاني: يظهر عند عودة من أتمّ حجزاً سابقاً (أو بإضافة ?second=1 إلى الرابط للتجربة) -->
+  <section class="second locked" id="secondBooking" aria-labelledby="secondTitle" aria-disabled="true" hidden>
+    <h2 id="secondTitle" data-en="Book your second appointment">حجز موعدك الثاني</h2>
+    <p class="second-lock" id="secondLock" data-en="This booking opens when your first appointment ends.">يُفتح هذا الحجز عند انتهاء موعد حجزك الأول.</p>
+    <p class="second-lock" id="secondWhen" hidden></p>
+    <p class="error" id="secondDeny" role="alert" hidden></p>
+    <button type="button" class="next" id="secondBtn" disabled data-en="Book your second appointment">احجز موعدك الثاني</button>
+  </section>
+
+  <!-- نموذج اللقاء الثاني: يظهر بعد بيانات العائد (زر «احجز موعدك الثاني») وقبل وصف القضية -->
+  <section class="second" id="feedbackBox" aria-labelledby="feedbackTitle" hidden>
+    <h2 id="feedbackTitle" data-en="Before your second meeting">قبل لقائك الثاني</h2>
+    <p data-en="The second meeting is for those who attended the first one and benefited from it. Please tell us honestly how it went; it takes one minute.">اللقاء الثاني لمن حضر اللقاء الأول واستفاد منه. أخبرنا بصدق كيف كان؛ يستغرق ذلك دقيقة واحدة.</p>
+    <form id="feedbackForm" novalidate>
+      <label><span data-en="Did you attend the first meeting?">هل حضرت اللقاء الأول؟</span>
+        <select name="attended">
+          <option value="" data-en="Choose…">اختر…</option>
+          <option value="yes" data-en="Yes, on time">نعم، في الموعد</option>
+          <option value="late" data-en="Yes, but I was late">نعم، لكنني تأخرت</option>
+          <option value="no" data-en="No, I did not attend">لا، لم أحضر</option>
+        </select>
+      </label>
+      <label><span data-en="How useful was the first meeting?">ما مدى استفادتك من اللقاء الأول؟</span>
+        <select name="rating">
+          <option value="" data-en="Choose…">اختر…</option>
+          <option value="5" data-en="5 — very useful">٥ — مفيد جداً</option>
+          <option value="4" data-en="4 — useful">٤ — مفيد</option>
+          <option value="3" data-en="3 — somewhat useful">٣ — مفيد إلى حد ما</option>
+          <option value="2" data-en="2 — little benefit">٢ — فائدته قليلة</option>
+          <option value="1" data-en="1 — no benefit">١ — لم أستفد</option>
+        </select>
+      </label>
+      <label><span data-en="How did you benefit? (please be honest)">كيف استفدت من اللقاء؟ (اكتب بصدق)</span>
+        <textarea name="benefit" rows="4" placeholder="مثال: عرفت الخطوة التالية، وفهمت موقفي، وتبيّن لي ما أحتاج إلى تجهيزه…" data-en-placeholder="e.g. I learned the next step, understood my position, and knew what to prepare…"></textarea>
+      </label>
+      <label><span data-en="What do you want from the second meeting?">ما الذي تريده من اللقاء الثاني؟</span>
+        <textarea name="nextAsk" rows="3"></textarea>
+      </label>
+      <label class="check"><input type="checkbox" name="quote"> <span data-en="I agree that the office may quote my opinion, fully anonymised <small class='opt'>(optional)</small>">أوافق على أن يستشهد المكتب برأيي دون ذكر أي بيانات تعرّف بي <small class="opt">(اختياري)</small></span></label>
+      <p class="hint" data-en="The second meeting is not an automatic right and is subject to the office's discretion and available times.">اللقاء الثاني ليس حقاً تلقائياً، ويخضع لتقدير المكتب والأوقات المتاحة.</p>
+      <p class="error" id="feedbackError" role="alert" hidden></p>
+      <button type="submit" class="next" data-en="Send and continue">أرسل وتابع</button>
+    </form>
+  </section>
+
+  <!-- 7. التأكيد -->
+  <section class="station locked" data-step="7" data-title="التأكيد">
+    <h2 data-en="Completing the confirmation fee secures the booking">إكمال رسم التأكيد لتثبيت الحجز</h2>
+    <p class="error" id="saveProblem" role="alert" hidden></p>
+    <button type="button" class="ghost" id="saveRetry" hidden data-en="Try again">أعد المحاولة</button>
+    <div class="summary" id="summary"></div>
+    <div class="meet-row" id="meetRow" hidden><strong data-en="Your meeting link (tap to open):">رابط اللقاء (اضغط لفتحه):</strong> <a id="meetLink" dir="ltr" target="_blank" rel="noopener"></a></div>
+    <div class="meet-row" id="manageRow" hidden><strong data-en="To change or cancel the appointment, keep this private link:">لتغيير الموعد أو إلغائه احتفظ بهذا الرابط الخاص:</strong> <a id="manageLink" rel="noopener"></a></div>
+
+    <div class="pay" id="pay">
+      <h3 data-en="Booking confirmation fee: 100 SAR">رسم تأكيد الحجز: ١٠٠ ريال</h3>
+      <p class="note" data-en="Transfer the amount to the following account, then send the transfer receipt via WhatsApp.">يُحوَّل المبلغ إلى الحساب التالي، ثم يُرسل إيصال التحويل عبر واتساب.</p>
+      <div class="pay-list">
+        <div class="pay-row">
+          <span class="pay-label" data-en="Bank">البنك</span>
+          <span class="pay-value" data-copy="بنك البلاد" data-copy-en="Bank Albilad" data-en="Bank Albilad">بنك البلاد</span>
+          <button type="button" class="copy ghost" aria-label="نسخ اسم البنك" data-en-aria-label="Copy bank name" data-en="Copy">نسخ</button>
+        </div>
+        <div class="pay-row">
+          <span class="pay-label" data-en="Beneficiary name">اسم المستفيد</span>
+          <span class="pay-value" dir="ltr" data-copy="Mohammed Ghazi Khaled Al Sulai">Mohammed Ghazi Khaled Al Sulai</span>
+          <button type="button" class="copy ghost" aria-label="نسخ اسم المستفيد" data-en-aria-label="Copy beneficiary name" data-en="Copy">نسخ</button>
+        </div>
+        <div class="pay-row">
+          <span class="pay-label" data-en="IBAN">رقم الآيبان</span>
+          <span class="pay-value pay-iban" dir="ltr" data-copy="SA5115000702146908630001">SA51 1500 0702 1469 0863 0001</span>
+          <button type="button" class="copy ghost" aria-label="نسخ رقم الآيبان" data-en-aria-label="Copy IBAN" data-en="Copy">نسخ</button>
+        </div>
+        <div class="pay-row">
+          <span class="pay-label" data-en="Amount">المبلغ</span>
+          <span class="pay-value" data-copy="100" data-en="100 SAR">١٠٠ ريال</span>
+          <button type="button" class="copy ghost" aria-label="نسخ المبلغ" data-en-aria-label="Copy amount" data-en="Copy">نسخ</button>
+        </div>
+        <div class="pay-row">
+          <span class="pay-label" data-en="Reference (write it in the transfer)">المرجع (اكتبه في التحويل)</span>
+          <span class="pay-value" id="payRef" data-copy=""></span>
+          <button type="button" class="copy ghost" aria-label="نسخ المرجع" data-en-aria-label="Copy reference" data-en="Copy">نسخ</button>
+        </div>
+      </div>
+      <div class="pay-actions">
+        <button type="button" class="ghost" id="copyAll" data-en="Copy all account details">نسخ كل بيانات الحساب</button>
+        <a class="pay-wa" id="sendReceipt" href="https://wa.me/966532808836" rel="noopener" data-en="Send the transfer receipt via WhatsApp">أرسل إيصال التحويل عبر واتساب</a>
+      </div>
+      <p class="hint" id="copyMsg" role="status" aria-live="polite"></p>
+      <div class="receipt-up">
+        <p class="hint" data-en="Or upload the transfer receipt here (PDF, JPG or PNG):">أو ارفع إيصال التحويل هنا (PDF أو JPG أو PNG):</p>
+        <label class="file-btn">
+          <input type="file" id="receiptInput" class="visually-hidden" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png">
+          <span data-en="+ Choose the receipt file">+ اختر ملف الإيصال</span>
+        </label>
+        <p class="hint" id="receiptStatus" role="status" aria-live="polite"></p>
+      </div>
+      <p class="note pay-wa-num"><span data-en="WhatsApp number for the receipt:">رقم الواتساب لإرسال الإيصال:</span> <a href="https://wa.me/966532808836" dir="ltr" rel="noopener">+966 53 280 8836</a></p>
+    </div>
+
+    <h3 data-en="What happens now?">ماذا يحدث الآن؟</h3>
+    <ul>
+      <li data-en="The professional lawyer's office reviews your case before the meeting.">يدقق مكتب المهني المحامي قضيتك قبل اللقاء.</li>
+      <li data-en="You will receive reminders before the meeting.">تصلك تذكيرات قبل اللقاء.</li>
+      <li data-en="The office will call you at the scheduled time.">يتصل بك المكتب في الموعد المحدد.</li>
+    </ul>
+    <fieldset class="reminder" id="reminder">
+      <legend data-en="When would you like to receive the reminder before the appointment?">متى تحب أن يصلك التذكير قبل الموعد؟</legend>
+      <p class="q-title" id="remMethodsTitle" data-en="Reminder methods">طرق التذكير</p>
+      <div class="rem-item" data-method="whatsapp">
+        <label class="check"><input type="checkbox" class="rem-method" value="whatsapp" checked> <span data-en="WhatsApp message">رسالة واتساب</span></label>
+        <div class="rem-rows">
+          <div class="rem-row">
+            <div class="rem-grid">
+              <label><span data-en="Time before the appointment">المدة قبل الموعد</span> <input class="rem-input" type="number" inputmode="numeric" min="0" step="1" placeholder="٠" data-en-placeholder="0"></label>
+              <label><span data-en="Unit">الوحدة</span> <select class="rem-unit"><option value="minute" data-en="Minutes">دقائق</option><option value="hour" data-en="Hours">ساعات</option><option value="day" data-en="Days">أيام</option></select></label>
+            </div>
+            <button type="button" class="ghost rem-remove" hidden data-en="Delete this reminder">حذف هذا التذكير</button>
+          </div>
+        </div>
+        <button type="button" class="ghost rem-add" data-en="+ Add another reminder">+ أضف تذكيراً آخر</button>
+      </div>
+      <div class="rem-item" data-method="call">
+        <label class="check"><input type="checkbox" class="rem-method" value="call"> <span data-en="Phone call">اتصال هاتفي</span></label>
+        <div class="rem-rows">
+          <div class="rem-row">
+            <div class="rem-grid">
+              <label><span data-en="Time before the appointment">المدة قبل الموعد</span> <input class="rem-input" type="number" inputmode="numeric" min="0" step="1" placeholder="٠" data-en-placeholder="0"></label>
+              <label><span data-en="Unit">الوحدة</span> <select class="rem-unit"><option value="minute" data-en="Minutes">دقائق</option><option value="hour" data-en="Hours">ساعات</option><option value="day" data-en="Days">أيام</option></select></label>
+            </div>
+            <button type="button" class="ghost rem-remove" hidden data-en="Delete this reminder">حذف هذا التذكير</button>
+          </div>
+        </div>
+        <button type="button" class="ghost rem-add" data-en="+ Add another reminder">+ أضف تذكيراً آخر</button>
+      </div>
+      <div class="rem-item" data-method="email">
+        <label class="check"><input type="checkbox" class="rem-method" value="email"> <span data-en="Email">بريد إلكتروني</span></label>
+        <div class="rem-rows">
+          <div class="rem-row">
+            <div class="rem-grid">
+              <label><span data-en="Time before the appointment">المدة قبل الموعد</span> <input class="rem-input" type="number" inputmode="numeric" min="0" step="1" placeholder="٠" data-en-placeholder="0"></label>
+              <label><span data-en="Unit">الوحدة</span> <select class="rem-unit"><option value="minute" data-en="Minutes">دقائق</option><option value="hour" data-en="Hours">ساعات</option><option value="day" data-en="Days">أيام</option></select></label>
+            </div>
+            <button type="button" class="ghost rem-remove" hidden data-en="Delete this reminder">حذف هذا التذكير</button>
+          </div>
+        </div>
+        <button type="button" class="ghost rem-add" data-en="+ Add another reminder">+ أضف تذكيراً آخر</button>
+      </div>
+      <p class="hint" id="remEmailHint" role="status" aria-live="polite" hidden></p>
+      <p class="hint" id="remPreview" role="status" aria-live="polite"></p>
+    </fieldset>
+
+    <button class="next" data-unlock="8" data-en="Next">التالي</button>
+  </section>
+
+  <!-- 8. الختام -->
+  <section class="station locked" data-step="8" data-title="الختام">
+    <h2 data-en="Thank you for giving us room to earn your trust">شكراً لعطائك مساحة للثقة</h2>
+    <p data-en="Everyone who comes to us leaves having understood their position, known their options, and felt reassured about the way ahead.">يخرج كل من دخل إلينا وقد فهم موقفه، وعرف خياراته، واطمأنّ إلى الطريق.</p>
+    <label class="check"><input type="checkbox" id="giftToggle" aria-controls="giftBox" aria-expanded="false"> <span data-en="I would like to gift this page to someone else">أرغب في إهداء الصفحة لشخص آخر</span></label>
+
+    <div class="gift-box" id="giftBox" hidden>
+      <label><span data-en="Recipient's name">اسم المُهدى إليه</span> <input id="giftName" autocomplete="off" placeholder="مثال: عبدالله بن محمد" data-en-placeholder="e.g. Abdullah bin Mohammed"></label>
+      <label><span data-en="Recipient's mobile">جوال المُهدى إليه</span> <input id="giftMobile" inputmode="tel" autocomplete="off" placeholder="مثال: 05XXXXXXXX" data-en-placeholder="e.g. 05XXXXXXXX"></label>
+      <label><span data-en="Recipient's email <small class='opt'>(optional)</small>">البريد الإلكتروني للمُهدى إليه <small class="opt">(اختياري)</small></span> <input id="giftEmail" type="email" autocomplete="off" placeholder="مثال: name@example.com" data-en-placeholder="e.g. name@example.com"></label>
+      <label><span data-en="Business the recipient is affiliated with <small class='opt'>(optional)</small>">المنشأة التجارية المنتسب لها <small class="opt">(اختياري)</small></span> <input id="giftCompany" autocomplete="off" placeholder="مثال: اسم الشركة أو المؤسسة" data-en-placeholder="e.g. name of the company or establishment"></label>
+      <p class="hint" data-en="Their details are used only to send them the page link, in a message from you.">بياناته لا تُستعمل إلا لإرسال رابط الصفحة إليه برسالتك أنت.</p>
+      <p class="error" id="giftError" role="alert" hidden></p>
+      <div class="gift-actions">
+        <button type="button" id="giftSend" data-en="Send the gift via WhatsApp">أرسل الإهداء عبر واتساب</button>
+        <button type="button" class="ghost" id="giftBtn" data-en="Copy page link">نسخ رابط الصفحة</button>
+      </div>
+      <p class="hint" id="giftMsg" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="extra-note">
+      <label><span data-en="Would you like to add any information?">حابب تضيف أي معلومة</span>
+        <textarea id="extraNote" name="extraNote" rows="3" placeholder="مثال: حابب اضيف....." data-en-placeholder="e.g. I would like to add....."></textarea>
+      </label>
+      <button type="button" class="ghost" id="extraSend" data-en="Send via WhatsApp">أرسل عبر واتساب</button>
+      <p class="error" id="extraError" role="alert" hidden></p>
+    </div>
+  </section>
+
+</main>
+
+<section class="terms" id="terms" hidden role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+  <h2 id="termsTitle" data-en="Terms and policy">الشروط والسياسة</h2>
+  <p class="draft-badge" data-en="Pending the lawyer's final approval. The Arabic text is the reference; this English version is a courtesy translation.">بانتظار الاعتماد النهائي من المحامي. النص العربي هو المرجع، والإنجليزي ترجمة للتيسير.</p>
+  <div class="terms-body">
+    <p data-en="<strong>Service provider:</strong> Office of Attorney Mohammed G. Al-Sulimani, licence No. 47749 dated 25/02/1447 AH (corresponding to 19-08-2025), 8833 Airport Street, Jabrah District, Taif 26523 (short address: <bdi>TADA8833</bdi>). Working hours: Sunday to Thursday: 10 AM to 2 PM, and 5 PM to 9 PM."><strong>مقدّم الخدمة:</strong> مكتب المحامي محمد بن غازي السليماني، ترخيص رقم ٤٧٧٤٩ بتاريخ ١٤٤٧/٠٢/٢٥هـ (الموافق ١٩-٠٨-٢٠٢٥م)، ٨٨٣٣ شارع المطار، حي جبرة، الطائف ٢٦٥٢٣ (العنوان المختصر: <bdi>TADA8833</bdi>). ساعات العمل: من الأحد إلى الخميس: من ١٠ صباحاً إلى ٢ ظهراً، ومن ٥ إلى ٩ مساءً.</p>
+    <p data-en="By using this page and ticking the consent box, you confirm that you have read and understood these terms and expressly agree to them.">باستخدامك هذه الصفحة وتأشيرك على مربع الموافقة، فإنك تقر بأنك قرأت هذه الشروط وفهمتها وتوافق عليها صراحةً.</p>
+
+    <h3 data-en="1. The meeting">١. اللقاء</h3>
+    <ul>
+      <li data-en="The meeting lasts <strong>13 minutes</strong>, and the call ends automatically when time is up.">مدة اللقاء <strong>١٣ دقيقة</strong>، وتنقطع المكالمة عند نهايتها.</li>
+      <li data-en="The meeting is for general awareness and guidance. It is not a power of attorney or a binding legal opinion, and it does not create an agency relationship between the parties.">اللقاء للتوعية والتوجيه العام، وليس توكيلاً ولا رأياً قانونياً ملزماً، ولا ينشئ علاقة وكالة بين الطرفين.</li>
+      <li data-en="Please write your case in full before the meeting, so the lawyer can read it and be prepared.">نرجو أن تكتب قضيتك كاملة قبل اللقاء، ليقرأها المحامي ويدخل مستعداً.</li>
+    </ul>
+
+    <h3 data-en="2. Fees">٢. المقابل</h3>
+    <ul>
+      <li data-en="The meeting is <strong>prepaid</strong>: its cost is borne by the office on your behalf, and you are not charged for the meeting itself, apart from the fees set out in clauses 3 and 4.">اللقاء <strong>مدفوع مسبقاً</strong>: تكلفته يتحملها المكتب عنك، ولا يُطلب منك مقابل عن اللقاء نفسه، عدا الرسوم المبيّنة في البندين ٣ و٤.</li>
+      <li data-en="Booking is accepted only within working hours, except for emergencies by phone call or an immediate WhatsApp message.">لا يُقبل الحجز إلا ضمن ساعات العمل، ويُستثنى الطارئ بالاتصال أو برسالة واتساب فورية.</li>
+    </ul>
+
+    <h3 data-en="3. Booking confirmation fee">٣. رسوم تأكيد الحجز</h3>
+    <ul>
+      <li data-en="A symbolic fee of <strong>100 SAR</strong> is paid when the booking is confirmed.">يُدفع عند تأكيد الحجز رسم رمزي قدره <strong>١٠٠ ريال</strong>.</li>
+      <li data-en="The fee is refunded in full to whoever attends at the scheduled time.">يُرد الرسم كاملاً لمن حضر في الموعد المحدد.</li>
+      <li data-en="The booking confirmation fee (100 SAR) is refunded in full if the booking is cancelled more than 31 hours before the appointment.">يُرد رسم تأكيد الحجز (١٠٠ ريال) كاملاً إذا أُلغي الحجز قبل الموعد بأكثر من ٣١ ساعة.</li>
+      <li data-en="The fee is not refunded in case of absence or lateness.">لا يُرد الرسم في حال الغياب أو التأخر عن الموعد.</li>
+      <li data-en="Payment is by bank transfer to the office account shown in the confirmation step, together with sending the transfer receipt.">يتم الدفع بالتحويل البنكي إلى حساب المكتب المبيّن في خطوة التأكيد، مع إرسال إيصال التحويل.</li>
+      <li data-en="The fee is refunded by transfer to the same account it was paid from.">يُرد الرسم بالتحويل نفسه إلى الحساب الذي دُفع منه.</li>
+    </ul>
+
+    <h3 data-en="4. Cancellation and changes">٤. الإلغاء والتغيير</h3>
+    <ul>
+      <li data-en="You may change your booking at any time before the appointment, using the link you receive in the confirmation message.">يمكنك تغيير موعد الحجز في أي وقت قبل الموعد، عبر الرابط الذي يصلك في رسالة التأكيد.</li>
+      <li data-en="If the change is made more than 31 hours before the appointment, there is no charge.">إذا كان التغيير قبل الموعد بأكثر من ٣١ ساعة فلا رسوم عليه.</li>
+      <li data-en="If the change is made within the 31 hours before the appointment, a refundable fee of <strong>300 SAR</strong> is paid.">إذا كان التغيير خلال الـ٣١ ساعة السابقة للموعد، فتُدفع رسوم مستردة قدرها <strong>٣٠٠ ريال</strong>.</li>
+      <li data-en="If you do not attend on time, the appointment is cancelled, and if you want to book another appointment, a refundable fee of <strong>300 SAR</strong> is paid.">إذا لم تحضر في الوقت المحدد يُلغى الموعد، وإذا أردت حجز موعد آخر فتُدفع رسوم مستردة قدرها <strong>٣٠٠ ريال</strong>.</li>
+      <li data-en="The change and rebooking fee (300 SAR) is refundable, and is refunded upon attending the new appointment on time, by transfer to the same account it was paid from.">رسوم التغيير وإعادة الحجز (٣٠٠ ريال) مستردة، وتُرد عند الحضور في الموعد الجديد في الوقت المحدد، بالتحويل نفسه إلى الحساب الذي دُفعت منه.</li>
+    </ul>
+
+    <h3 data-en="5. Second meeting">٥. اللقاء الثاني</h3>
+    <ul>
+      <li data-en="A second meeting is available to whoever attended the first meeting, benefited from it, and shared how they benefited in the form provided after the meeting.">يُتاح لقاء ثانٍ لمن حضر اللقاء الأول واستفاد منه وشارك حقيقة استفادته في النموذج المخصص بعد اللقاء.</li>
+      <li data-en="The second meeting is not an automatic right and is subject to the office's discretion and available times.">اللقاء الثاني ليس حقاً تلقائياً، ويخضع لتقدير المكتب والأوقات المتاحة.</li>
+    </ul>
+
+    <h3 data-en="6. Confidentiality">٦. السرية</h3>
+    <ul>
+      <li data-en="Information exchanged between the office and the visitor, whether an individual or an organisation, is treated with mutual confidentiality in accordance with the professional conduct rules for lawyers.">تُعامل المعلومات بين المكتب والزائر، فرداً كان أو منشأة، بسرية متبادلة وفق قواعد السلوك المهني للمحامين.</li>
+      <li data-en="Nothing concerning you is mentioned in any promotional material or story unless fully anonymised, or with your separate written consent.">لا يُذكر شيء يخصك في أي مادة تعريفية أو قصة إلا مجهّلاً تماماً، أو بموافقتك الكتابية المنفصلة.</li>
+    </ul>
+
+    <h3 data-en="7. Personal data">٧. البيانات الشخصية</h3>
+    <ul>
+      <li data-en="<strong>What we collect:</strong> name, mobile number, email, organisation details if any, and the details of your case."><strong>ما نجمعه:</strong> الاسم والجوال والبريد وبيانات المنشأة إن وُجدت وتفاصيل قضيتك.</li>
+      <li data-en="<strong>Purpose:</strong> verifying your identity, setting the appointment, preparing the lawyer for the meeting, and checking for conflicts of interest."><strong>الغرض:</strong> التحقق من هويتك، وتحديد الموعد، وإعداد المحامي للقاء، وفحص تعارض المصالح.</li>
+      <li data-en="<strong>Retention period:</strong> 90 days from your registration, after which the booking record is deleted automatically. If you become a client of the office, the lawyer keeps your file for the period required by the legal-profession rules and professional records in the Kingdom."><strong>مدة الاحتفاظ:</strong> ٩٠ يوماً من تاريخ تسجيلك، ثم يُحذف سجل الحجز تلقائياً. وإن أصبحتَ موكِّلاً للمكتب فيحتفظ المحامي بملفك المدة التي تقتضيها أنظمة المحاماة والسجلات المهنية في المملكة.</li>
+      <li data-en="<strong>Who can see it:</strong> the lawyer and those who work with him in the office only, as needed."><strong>من يطّلع:</strong> المحامي ومن يعمل معه في المكتب فقط، بحسب الحاجة.</li>
+      <li data-en="<strong>Where it is stored:</strong> your data is processed and stored on trusted cloud services (Google and Cloudflare, and WhatsApp if you choose it for reminders). Their servers may be outside the Kingdom. The transfer is limited to what is needed to provide the service, with suitable safeguards, in line with the Kingdom's Personal Data Protection Law."><strong>مكان الحفظ:</strong> تُعالَج بياناتك وتُحفظ عبر خدمات سحابية موثوقة (Google وCloudflare، وواتساب إن اخترته للتذكير)، وقد تقع خوادمها خارج المملكة. ويقتصر النقل على ما يلزم لتقديم الخدمة وبضوابط حماية مناسبة، وفق نظام حماية البيانات الشخصية في المملكة.</li>
+      <li data-en="<strong>Your rights:</strong> to know how your data is used, to access it, to request its correction or deletion, and to withdraw your consent at any time, by writing to the office on WhatsApp at +966532808836. We reply within 30 days."><strong>حقوقك:</strong> العلم بكيفية استخدام بياناتك، والاطلاع عليها، وطلب تصحيحها أو حذفها، وسحب موافقتك في أي وقت، بمراسلة المكتب على واتساب ٠٥٣٢٨٠٨٨٣٦ (+966532808836). ونرد خلال ٣٠ يوماً.</li>
+      <li data-en="<strong>Voice recording:</strong> if you choose to explain by voice, it is kept under the same safeguards, and it is processed temporarily by an automatic speech-to-text service to produce the text."><strong>التسجيل الصوتي:</strong> إن اخترت الشرح بالصوت، فيُحفظ بالضوابط نفسها، ويُعالَج مؤقتاً عبر خدمة آلية لتحويل الصوت إلى نص.</li>
+      <li data-en="<strong>Case summary:</strong> an automatic tool writes a short summary of what you wrote, so the lawyer can prepare. The lawyer reviews it, and it is not legal advice."><strong>ملخص القضية:</strong> تكتب أداة آلية ملخصاً قصيراً لما كتبته ليتحضّر المحامي، ويراجعه المحامي، وهو ليس رأياً قانونياً.</li>
+    </ul>
+
+    <h3 data-en="8. Marketing">٨. التسويق</h3>
+    <ul>
+      <li data-en="We do not use your data for marketing or promotional communication except with explicit, separate written consent.">لا نستخدم بياناتك في التسويق أو التواصل الترويجي إلا بموافقة كتابية صريحة ومنفصلة.</li>
+      <li data-en="Declining consent does not affect your right to the meeting.">عدم الموافقة لا يؤثر على حصولك على اللقاء.</li>
+    </ul>
+
+    <h3 data-en="9. Conflict of interest">٩. تعارض المصالح</h3>
+    <ul>
+      <li data-en="The office may decline any case in which a conflict of interest arises or which falls outside its specialisation, and anything you paid will be refunded to you.">من حق المكتب الاعتذار عن أي قضية يظهر فيها تعارض مصالح أو لا تدخل في اختصاصه، ويُرد لك ما دفعتَه إن وُجد.</li>
+      <li data-en="That is why we ask for the other party's name, so the conflict can be checked before the lawyer reads your case.">لذلك نطلب اسم الطرف الآخر، ليُفحص التعارض قبل أن يطّلع المحامي على قضيتك.</li>
+    </ul>
+
+    <h3 data-en="Emergency">الطوارئ</h3>
+    <p data-en="The emergency button does not book an appointment; it connects you to the office. The response is immediate, except during prayer times and meetings, and it does not replace contacting the competent authorities in urgent situations.">زر الطوارئ لا يحجز موعداً، بل يوصلك إلى المكتب. يكون الرد عليه فورياً، عدا أوقات الصلاة والاجتماعات، وهو لا يغني عن مراجعة الجهات المختصة في الحالات العاجلة.</p>
+  </div>
+  <button class="ghost" id="closeTerms" data-en="Close">إغلاق</button>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contactTitle">
+  <h2 id="contactTitle" data-en="Contact us">تواصل معنا</h2>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+      <b data-en="Working hours">ساعات العمل</b>
+      <span data-en="Sunday to Thursday: 10 AM to 2 PM, and 5 PM to 9 PM">من الأحد إلى الخميس: من ١٠ صباحاً إلى ٢ ظهراً، ومن ٥ إلى ٩ مساءً</span>
+    </div>
+    <div class="contact-card">
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+      <b data-en="Address">العنوان</b>
+      <span data-en="8833 Airport Street, Jabrah District, Taif 26523 (short address: <bdi>TADA8833</bdi>)">٨٨٣٣ شارع المطار، حي جبرة، الطائف ٢٦٥٢٣ (العنوان المختصر: <bdi>TADA8833</bdi>)</span>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=8833+Airport+Street+Jabrah+Taif+26523" target="_blank" rel="noopener" data-en="Open in Maps">افتح في الخريطة</a>
+    </div>
+    <div class="contact-card">
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+      <b data-en="Emergencies only">للطوارئ فقط</b>
+      <span data-en="Immediate response, except during prayer times and meetings.">الرد فوري، عدا أوقات الصلاة والاجتماعات.</span>
+      <span class="contact-links"><a href="https://wa.me/966532808836" target="_blank" rel="noopener" data-en="WhatsApp">واتساب</a> <a href="tel:+966532808836" data-en="Call">اتصال</a></span>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="مسار الصفحة" data-en-aria-label="Breadcrumb"><a href="/" data-en="Al-Ghazi Legal Group">مجموعة الغازي القانونية</a><span aria-hidden="true">›</span><span data-en="Booking">الحجز</span></nav>
+    <div class="foot__cols">
+      <div><h2 data-en="Office">المكتب</h2><ul><li><a href="/practice-areas/" data-en="Services">الخدمات</a></li><li><a href="/about/" data-en="About us">من نحن</a></li><li><a href="/contact/" data-en="Visit">الزيارة</a></li><li><a href="book.html" data-en="Book a session">احجز جلسة</a></li></ul></div>
+      <div><h2 data-en="Contact">تواصل</h2><ul><li><a href="https://wa.me/966532808836" target="_blank" rel="noopener noreferrer" data-en="WhatsApp">واتساب</a></li><li><bdi dir="ltr">+966 53 280 8836</bdi></li><li>info@alghazi.sa</li><li>bookings@alghazi.sa</li></ul></div>
+      <div><h2 data-en="Legal">نظامي</h2><ul><li><a href="/privacy/" data-en="Privacy">الخصوصية</a></li><li><a href="/terms/" data-en="Terms">الشروط</a></li><li><a href="https://eservice.sba.gov.sa/directory/9490" target="_blank" rel="noopener noreferrer" data-en="Bar Association directory">دليل هيئة المحامين</a></li></ul></div>
+      <div><h2 data-en="Follow">تابعنا</h2><ul><li><bdi dir="ltr">@alghazilaw</bdi></li></ul></div>
+    </div>
+    <div class="foot__legal">
+      <p data-en="Office of Attorney Mohammed G. Al-Sulimani · Licence No. 47749 · dated 25/02/1447 AH · Taif, Saudi Arabia">مكتب المحامي محمد بن غازي السليماني · رقم الترخيص ٤٧٧٤٩ · تاريخه ١٤٤٧/٠٢/٢٥هـ · الطائف، المملكة العربية السعودية</p>
+      <p>&copy; <span data-en="2026 Al-Ghazi Legal Group · All rights reserved">٢٠٢٦ مجموعة الغازي القانونية · جميع الحقوق محفوظة</span></p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/966532808836?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%88%D8%B1%D8%AD%D9%85%D8%A9%20%D8%A7%D9%84%D9%84%D9%87%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A8%D9%86%20%D8%BA%D8%A7%D8%B2%D9%8A%20%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%D9%8A." target="_blank" rel="noopener noreferrer" aria-label="واتساب" data-en-aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+
+<div class="emergency" id="emergency">
+  <button id="emBtn" aria-expanded="false" aria-controls="emPanel" data-en="Emergency?">طارئ؟</button>
+  <div id="emPanel" hidden>
+    <a href="https://wa.me/966532808836" rel="noopener" data-en="WhatsApp">واتساب</a>
+    <a href="tel:+966532808836" data-en="Call">اتصال</a>
+    <p class="hint" data-en="Immediate response, except during prayer times and meetings.">الرد فوري، عدا أوقات الصلاة والاجتماعات.</p>
+  </div>
+</div>
+
+<script src="/book/lang.js"></script>
+<script src="/book/app.js"></script>
+<script src="/book/shell.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Old addresses that may already be known to search engines or shared in messages (spec section 12).
+/services        /practice-areas/   301
+/services.html   /practice-areas/   301
+/index.html      /                  301
+/privacy.html    /privacy/          301
+/terms.html      /terms/            301

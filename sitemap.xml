@@ -1,7 +1,171 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://alghazi.sa/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/practice-areas/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/practice-areas/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/practice-areas/litigation/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/litigation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/litigation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/litigation/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/practice-areas/litigation/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/litigation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/litigation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/litigation/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/practice-areas/companies/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/companies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/companies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/companies/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/practice-areas/companies/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/companies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/companies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/companies/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/practice-areas/finance/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/finance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/finance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/finance/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/practice-areas/finance/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/finance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/finance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/finance/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/practice-areas/tax/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/tax/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/tax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/tax/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/practice-areas/tax/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/tax/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/tax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/tax/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/practice-areas/property/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/property/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/property/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/property/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/practice-areas/property/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/property/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/property/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/property/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/practice-areas/technology/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/technology/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/technology/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/technology/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/practice-areas/technology/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/practice-areas/technology/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/practice-areas/technology/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/practice-areas/technology/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/consultation/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/consultation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/consultation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/consultation/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/consultation/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/consultation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/consultation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/consultation/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/faq/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/faq/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/faq/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/faq/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/contact/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/contact/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/contact/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/contact/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/accessibility/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/accessibility/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/accessibility/"/>
   </url>
 </urlset>

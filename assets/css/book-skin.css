@@ -1,0 +1,120 @@
+/* Booking page skin. The steps, their markup and app.js are unchanged; book/style.css still supplies
+   the working layout of each step. This file, loaded after it and after site-74.css, repaints everything
+   in the main site's design: white and soft grey, one deep-gold accent, Almarai, pill buttons, no shadows. */
+body.bookpage {
+  --font-display: var(--font); --font-body: var(--font);
+  --gold: #b8923a; --gold-deep: #7a5d17; --charcoal: #232323; --grey: #77726a;
+  --ivory: #f5f4f2; --ivory-2: #f5f4f2; --stone: #f5f4f2; --bg: #fff;
+  --ink: #1f1d1a; --ink-soft: rgba(31, 29, 26, .72); --line: #d9d6d0;
+  --shadow: none; --shadow-lift: none; --col: 680px; --band-pad: clamp(56px, 8vw, 96px);
+  background: #fff; padding-bottom: 0;
+}
+.bookpage .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* header: step counter where the home page has its book button, and a hairline progress bar */
+.bookpage .bar .progress { margin-inline-start: auto; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.bookpage .bar .progress-track { position: absolute; inset-inline: 0; inset-block-end: 0; top: auto; height: 2px; background: transparent; border-radius: 0; overflow: hidden; }
+.bookpage #progressFill { display: block; height: 100%; background: var(--accent); border-radius: 0; box-shadow: none; transition: width .6s cubic-bezier(.16, .84, .3, 1); }
+.bookpage .bar button { box-shadow: none; }
+.bookpage .demo-banner { position: static; margin-block-start: var(--bar); background: var(--soft); color: var(--muted); font-size: 12px; line-height: 1.6; letter-spacing: 0; text-align: center; padding: 6px 5%; }
+
+/* every band: white or soft grey, centred heading in the site's type scale */
+.bookpage main { max-width: none; margin: 0; padding: 0; }
+.bookpage .station, .bookpage .about, .bookpage .how, .bookpage .second, .bookpage .contact { border: 0; border-radius: 0; box-shadow: none; }
+.bookpage .station h2, .bookpage .about h2, .bookpage .how h2, .bookpage .second h2, .bookpage .contact > h2 { font: 700 clamp(28px, 4vw, 40px)/1.3 var(--font); letter-spacing: 0; color: var(--ink); text-align: center; margin-block: 0 20px; }
+html[lang="en"] .bookpage h2, html[lang="en"] .bookpage h3 { font-family: var(--font); line-height: 1.15; }
+.bookpage .station > h2::after, .bookpage .about > h2::after, .bookpage .how > h2::after { display: none; }
+.bookpage .station h3, .bookpage .terms h3 { font: 700 21px/1.4 var(--font); color: var(--ink); }
+.bookpage .about::before, .bookpage .how::before { display: none; }
+.bookpage .how, .bookpage .contact, .bookpage .second { background: var(--soft); }
+.bookpage .lead { color: var(--accent); }
+.bookpage .hint { color: var(--muted); font-size: 14px; }
+.bookpage main a, .bookpage .terms a { color: var(--accent); }
+.bookpage .eyebrow, .bookpage .eyebrow.dark { border: 0; background: none; padding: 0; color: var(--muted); font-size: 14px; font-weight: 400; letter-spacing: 0; box-shadow: none; }
+.bookpage .eyebrow::before { display: none; }
+
+/* opening band: the same tile as the home page's first screen */
+.bookpage .station[data-step="1"] { --mx: 50%; --my: 50%; min-height: clamp(500px, 54vw, 692px); padding-block: 56px 72px; background: radial-gradient(120% 70% at 50% 100%, #fff 0, var(--soft) 62%); color: var(--ink); text-align: center; align-items: center; justify-content: center; gap: 8px; }
+.bookpage .station[data-step="1"]::before, .bookpage .station[data-step="1"]::after, .bookpage .hero-spot, .bookpage .scroll-cue { display: none; }
+.bookpage .station[data-step="1"] .hero-logo { width: 60px; height: auto; margin: 0 0 6px; filter: none; animation: none; }
+.bookpage .station[data-step="1"] h2 { order: -1; font: 400 17px/1.7 var(--font); color: var(--muted); background: none; -webkit-background-clip: border-box; background-clip: border-box; -webkit-text-fill-color: currentColor; text-shadow: none; animation: none; margin: 0; }
+.bookpage .station[data-step="1"] .lead { font: 700 clamp(32px, 5.6vw, 56px)/1.3 var(--font); color: var(--ink); margin: 0; }
+html[lang="en"] .bookpage .station[data-step="1"] .lead { line-height: 1.1; }
+.bookpage .station[data-step="1"] p:not(.lead):not(.eyebrow) { font-size: clamp(19px, 2.2vw, 24px); line-height: 1.5; color: var(--muted); max-width: 26em; margin: 0; }
+.bookpage .cta-row { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; align-items: center; margin-block-start: 18px; }
+.bookpage .station[data-step="1"] .next { margin: 0; padding: 11px 26px; font-size: 17px; width: auto; animation: none; }
+.bookpage .cta-ghost { display: inline-block; padding: 11px 22px; border-radius: 980px; border: 1px solid var(--accent); background: transparent; color: var(--accent); font: 700 17px/1.3 var(--font); text-decoration: none; box-shadow: none; }
+.bookpage .cta-ghost:hover { background: transparent; border-color: #654c12; color: #654c12; }
+
+/* buttons: the site's pills */
+.bookpage button.next, .bookpage .pay-wa, .bookpage .file-btn { background: var(--accent); background-image: none; color: #fff; border: 1px solid var(--accent); border-radius: 980px; padding: 11px 26px; font: 700 17px/1.3 var(--font); box-shadow: none; text-shadow: none; overflow: visible; }
+.bookpage button.next::after, .bookpage .pay-wa::after, .bookpage .file-btn::after { display: none; }
+.bookpage button.next:hover:not(:disabled), .bookpage .pay-wa:hover, .bookpage .file-btn:hover { background: #654c12; border-color: #654c12; box-shadow: none; transform: none; }
+.bookpage main button.ghost, .bookpage .terms button.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); border-radius: 980px; padding: 10px 22px; font: 700 16px/1.3 var(--font); }
+.bookpage main button.ghost:hover { color: #654c12; border-color: #654c12; }
+.bookpage main button:disabled, .bookpage main button.next:disabled { background: #cfcbc4; border-color: #cfcbc4; color: #fff; box-shadow: none; }
+.bookpage button.next.danger { background: #a33a3a; border-color: #a33a3a; }
+.bookpage .terms-btn { color: var(--accent); }
+
+/* fields */
+.bookpage label { font-size: 15px; color: var(--ink); }
+.bookpage main input:not([type=checkbox]):not([type=radio]):not([type=file]), .bookpage main select, .bookpage main textarea { background: #fff; border: 1px solid #b9b5ad; border-radius: 12px; padding: 13px 16px; font: 400 17px/1.5 var(--font); color: var(--ink); box-shadow: none; }
+.bookpage main input:not([type=checkbox]):hover, .bookpage main select:hover, .bookpage main textarea:hover { border-color: #8c877e; }
+.bookpage main input:not([type=checkbox]):focus, .bookpage main select:focus, .bookpage main textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(122, 93, 23, .16); outline: none; }
+.bookpage input[type=checkbox], .bookpage input[type=radio] { accent-color: var(--accent); }
+.bookpage :focus-visible { outline-color: var(--accent); }
+.bookpage .privacy { background: var(--soft); border: 0; border-radius: 12px; padding: 14px 16px; font-size: 14px; color: var(--muted); }
+.bookpage .error { color: #a33a3a; }
+.bookpage .video-box video { border-radius: 18px; box-shadow: none; background: var(--dark); }
+
+/* fact, step and contact items: an icon, a name and a line, with no boxes (the services-page pattern) */
+.bookpage .facts li, .bookpage .how-steps li, .bookpage .contact-card { background: none; border: 0; border-radius: 0; box-shadow: none; padding: 0 8px; }
+.bookpage .facts li:hover, .bookpage .how-steps li:hover { transform: none; box-shadow: none; }
+.bookpage .facts .ic, .bookpage .how-steps .ic, .bookpage .contact-card .ic { width: 56px; height: 56px; margin: 0 auto 12px; background: none; border: 0; border-radius: 0; box-shadow: none; color: #b8923a; }
+.bookpage .facts .ic svg, .bookpage .how-steps .ic svg, .bookpage .contact-card .ic svg { width: 44px; height: 44px; stroke-width: 1.2; }
+.bookpage .facts b, .bookpage .how-steps b, .bookpage .contact-card b { font: 700 21px/1.4 var(--font); color: var(--ink); }
+.bookpage .facts span, .bookpage .how-steps li > span:last-child, .bookpage .contact-card > span:not(.ic) { font-size: 15px; line-height: 1.7; color: var(--muted); }
+.bookpage .how-steps { padding-top: 0; margin-top: 40px; gap: 40px 24px; }
+.bookpage .how-steps li::after, .bookpage .how-steps::before { display: none; }
+.bookpage .facts { margin-top: 44px; gap: 32px 16px; }
+.bookpage .about-text { font-size: clamp(17px, 2vw, 21px); line-height: 1.7; color: var(--muted); }
+.bookpage .contact { border: 0; padding-block: var(--band-pad); }
+.bookpage .contact-grid { gap: 40px 24px; }
+.bookpage .contact-card a { color: var(--accent); }
+
+/* small parts */
+.bookpage .terms { border: 0; border-radius: 18px; box-shadow: 0 24px 64px rgba(31, 29, 26, .28); }
+.bookpage .emergency > button { background: var(--dark); color: #fff; border: 0; border-radius: 980px; padding: 9px 18px; font: 700 14px/1.3 var(--font); box-shadow: none; }
+.bookpage .foot { margin: 0; }
+
+@media (max-width: 760px) {
+  .bookpage .station[data-step="1"] { min-height: 500px; padding-block: 40px 56px; }
+  .bookpage .station[data-step="1"] .next { width: auto; }
+  .bookpage .how-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bookpage .facts, .bookpage .contact-grid { grid-template-columns: 1fr; }
+}
+
+/* panels inside the steps: one soft-grey rounded block, no gold frames */
+.bookpage .guide, .bookpage .recorder, .bookpage .docs, .bookpage .pay, .bookpage .reminder, .bookpage .gift-box, .bookpage .meet-row, .bookpage .summary, .bookpage p.note { background: var(--soft); border: 0; border-radius: 18px; box-shadow: none; }
+.bookpage .station:nth-of-type(even) .guide, .bookpage .station:nth-of-type(even) .recorder, .bookpage .station:nth-of-type(even) .docs { background: var(--soft); }
+.bookpage .meet-row { border-inline-start: 0; }
+.bookpage .pay-row { border-color: var(--line); }
+.bookpage .cal-frame { border: 1px solid var(--line); border-radius: 18px; }
+.bookpage .station[data-step="1"] .next { background: var(--accent); background-image: none; box-shadow: none; }
+.bookpage main button:not(.ghost):not(.rec-delete):not(.choice-btn):not(.terms-btn):not(:disabled) { background-color: var(--accent); background-image: none; border-color: var(--accent); color: #fff; }
+.bookpage main button { border-radius: 980px; box-shadow: none; font-family: var(--font); }
+.bookpage .rec-btn { box-shadow: none; }
+.bookpage .choice-btn { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.bookpage .choice-btn[aria-pressed="true"], .bookpage .choice-btn.active, .bookpage .choice-btn.is-active { background: var(--accent); color: #fff; }
+.bookpage .terms-btn { background: transparent; border: 1px solid var(--accent); border-radius: 980px; color: var(--accent); padding: 8px 18px; font: 700 15px/1.3 var(--font); }
+.bookpage .rec-delete { background: transparent; }
+.bookpage .station:not([data-step="1"]) > h2:first-child::before { background: none; color: var(--accent); border: 1px solid var(--accent); box-shadow: none; font-family: var(--font); }
+html[lang] .bookpage .station.done:not([data-step="1"]) > h2:first-child::before { background: var(--accent); color: #fff; }
+html[lang] .bookpage .station[data-step="1"] h2 { font-size: 17px; line-height: 1.7; font-weight: 400; }
+.bookpage .bar .lang, .bookpage .bar .menu-btn { margin: 0; border-radius: 0; transform: none; }
+.bookpage .bar .lang { padding: 0; }
+
+/* manager's notes, 7 Dec */
+html[lang] .bookpage .station[data-step="1"] h2 { font-size: clamp(32px, 5.6vw, 56px); line-height: 1.3; font-weight: 700; color: var(--ink); }
+html[lang] .bookpage .emergency { inset-inline-start: auto; right: auto; left: 16px; }
+html[lang] .bookpage .station[data-step="1"] .lead { max-width: none; text-wrap: balance; }
