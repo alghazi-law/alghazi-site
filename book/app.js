@@ -868,21 +868,17 @@
       type: f.type ? f.type.value : '', other: f.other.value, hasVoice: detailsRecorder.hasRecording()
     }).then(sendAttachments);
     unlock(6);
+    loadSlots();
   });
 
-  // ---------- station 6: sample slots (replace with the real Google Calendar page later) ----------
-  // The visitor books on the Google Calendar page, then writes the time they chose here.
-  var slotInput = document.getElementById('slotInput');
+  // ---------- station 6: the appointment ----------
+  // The visitor picks a free time from the list; the server takes it from the office calendar and books it there.
   var bookBtn = document.getElementById('bookBtn');
   var channelSel = document.getElementById('channel');
   var booked = false;
 
-  // Two ways to choose: the Google Calendar page ('cal') or a drop-down list of free times ('list').
-  var mode = 'cal';
-  var panelCal = document.getElementById('panelCal');
-  var panelList = document.getElementById('panelList');
-  var modeCalBtn = document.getElementById('modeCal');
-  var modeListBtn = document.getElementById('modeList');
+  // One way to choose: a drop-down list of the office calendar's free times.
+  var mode = 'list';
   var slotSelect = document.getElementById('slotSelect');
   var slotListMsg = document.getElementById('slotListMsg');
   var bookError = document.getElementById('bookError');
@@ -951,71 +947,19 @@
       .then(function (r) { if (!r.ok) throw new Error('slots'); return r.json(); })
       .then(function (d) {
         freeList = d.slots || [];
-        slotListMsg.textContent = freeList.some(function (s) { return !s.booked; }) ? '' : L('لا توجد مواعيد متاحة حالياً. جرّب التقويم.', 'No times are available right now. Try the calendar.');
+        slotListMsg.textContent = freeList.some(function (s) { return !s.booked; }) ? '' : L('لا توجد مواعيد متاحة حالياً. جرّب لاحقاً أو تواصل معنا.', 'No times are available right now. Please try later or contact us.');
         renderSlotOptions();
       })
       .catch(function () {
         freeList = null;
-        slotListMsg.textContent = L('تعذّر تحميل المواعيد. استخدم التقويم.', 'The times could not be loaded. Please use the calendar.');
+        slotListMsg.textContent = L('تعذّر تحميل المواعيد. أعد تحميل الصفحة بعد قليل.', 'The times could not be loaded. Please reload the page in a moment.');
       });
   }
 
-  function setMode(next) {
-    mode = next;
-    panelCal.hidden = next !== 'cal';
-    panelList.hidden = next !== 'list';
-    modeCalBtn.setAttribute('aria-pressed', String(next === 'cal'));
-    modeListBtn.setAttribute('aria-pressed', String(next === 'list'));
-    show(bookError, '');
-    if (next === 'list') loadSlots();
-    updateBook();
-  }
-  modeCalBtn.addEventListener('click', function () { setMode('cal'); });
-  modeListBtn.addEventListener('click', function () { setMode('list'); });
   slotSelect.addEventListener('change', function () { show(bookError, ''); updateBook(); });
-
-  if (state.slot) slotInput.value = state.slot;
-  slotInput.addEventListener('input', function () {
-    state.slot = slotInput.value.trim() || null;
-    state.slotAuto = false;
-    state.slotStart = null; state.slotEnd = null;      // a typed time has no exact timestamp
-    state.slotIdx = state.slot ? 0 : -1;
-    save();
-    updateBook();
-  });
   function paintSlots() { renderSlotOptions(); }
-
-  // Automatic check: while step 6 is open, ask the server whether the visitor's booking
-  // has appeared in the office calendar. If the server is not there, the typed time still works.
-  var calNote = document.getElementById('calFound');
-  function pollBooking() {
-    if (state.unlocked < 6 || state.unlocked > 6 || document.hidden) return;
-    if (state.slot && state.slotAuto) return;
-    // The booking must have been made after the visitor reached this step; start a fresh window
-    // if the saved one is old (a tab left open for hours).
-    if (!state.calSince || Date.now() - Date.parse(state.calSince) > 3 * 3600000) {
-      state.calSince = new Date(Date.now() - 2 * 60000).toISOString();
-      save();
-    }
-    if (!state.visitorId) return;        // only a registered visitor may ask the server about a booking
-    fetch('/api/booking?since=' + encodeURIComponent(state.calSince), {
-      cache: 'no-store',
-      headers: { 'X-Visitor-Id': state.visitorId, 'X-Session-Key': state.sessionKey }
-    })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (d) {
-        if (!d || !d.found) return;
-        var when = new Date(d.start);
-        var text = dayLabel(when, 'ar') + ' ' + timeLabel(when, 'ar');
-        slotInput.value = text;
-        state.slot = text; state.slotIdx = 0; state.slotAuto = true;
-        state.slotStart = d.start; state.slotEnd = d.end || d.start;
-        save(); updateBook();
-        calNote.hidden = false;
-      })
-      .catch(function () { /* no server: the visitor types the time */ });
-  }
-  setInterval(pollBooking, 8000);
+  // A visitor who returns to an open step 6 (page reload) gets the list straight away.
+  if (state.unlocked === 6) loadSlots();
 
   var summaryEl = document.getElementById('summary');
   function paintSummary() {
@@ -1103,9 +1047,9 @@
       } else if (res.status === 401) {
         show(bookError, L('انتهت جلستك. أعد تحميل الصفحة وأدخل بياناتك من جديد.', 'Your session has ended. Please reload the page and enter your details again.'));
       } else if (res.status === 0) {
-        show(bookError, L('تعذّر الاتصال. جرّب التقويم أو أعد المحاولة.', 'Could not connect. Please try the calendar or try again.'));
+        show(bookError, L('تعذّر الاتصال. أعد المحاولة.', 'Could not connect. Please try again.'));
       } else {
-        show(bookError, L('تعذّر تثبيت الموعد الآن. جرّب التقويم أو أعد المحاولة.', 'The appointment could not be saved right now. Please try the calendar or try again.'));
+        show(bookError, L('تعذّر تثبيت الموعد الآن. أعد المحاولة بعد قليل.', 'The appointment could not be saved right now. Please try again in a moment.'));
       }
     }).then(updateBook);
   });
