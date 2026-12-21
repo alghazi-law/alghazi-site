@@ -16,10 +16,10 @@ body.bookpage {
 .bookpage .bar .progress-track { position: absolute; inset-inline: 0; inset-block-end: 0; top: auto; height: 2px; background: transparent; border-radius: 0; overflow: hidden; }
 .bookpage #progressFill { display: block; height: 100%; background: var(--accent); border-radius: 0; box-shadow: none; transition: width .6s cubic-bezier(.16, .84, .3, 1); }
 .bookpage .bar button { box-shadow: none; }
-.bookpage .demo-banner { position: static; margin-block-start: var(--bar); background: var(--soft); color: var(--muted); font-size: 12px; line-height: 1.6; letter-spacing: 0; text-align: center; padding: 6px 5%; }
+/* space under the fixed top bar (this used to come from the demo banner, now removed) */
 
 /* every band: white or soft grey, centred heading in the site's type scale */
-.bookpage main { max-width: none; margin: 0; padding: 0; }
+.bookpage main { max-width: none; margin: var(--bar) 0 0; padding: 0; }
 .bookpage .station, .bookpage .about, .bookpage .how, .bookpage .second, .bookpage .contact { border: 0; border-radius: 0; box-shadow: none; }
 .bookpage .station h2, .bookpage .about h2, .bookpage .how h2, .bookpage .second h2, .bookpage .contact > h2 { font: 700 clamp(28px, 4vw, 40px)/1.3 var(--font); letter-spacing: 0; color: var(--ink); text-align: center; margin-block: 0 20px; }
 html[lang="en"] .bookpage h2, html[lang="en"] .bookpage h3 { font-family: var(--font); line-height: 1.15; }
