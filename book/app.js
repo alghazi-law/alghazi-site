@@ -1250,7 +1250,7 @@
   function buildReceiptLink() {
     var mobile = dataForm.elements.mobile.value.trim();
     var name = dataForm.elements.fullname.value.trim();
-    var msg = 'السلام عليكم، هذا إيصال تحويل رسم تأكيد الحجز (١٠٠ ريال).' +
+    var msg = 'السلام عليكم، هذا إيصال تحويل رسم تأكيد الحجز (٢٠٠ ريال).' +
       (name ? '\nالاسم: ' + name : '') +
       (mobile ? '\nالجوال: ' + mobile : '') +
       (state.slot ? '\nالموعد: ' + state.slot : '') +
