@@ -1,6 +1,7 @@
 /* "Coming soon" teaser (approved design, 23 Dec 2026).
-   Until Sunday 27 December 2026 at 00:00 Riyadh time, every page is shown softly blurred behind a notice
-   with a countdown; nothing on the page can be clicked or reached by keyboard. Only the X account opens.
+   Until Sunday 27 December 2026 at 00:00 Riyadh time, every page is shown blurred behind a notice
+   with a countdown; the page still scrolls (mouse wheel or finger) with the notice staying in place,
+   but nothing on it can be clicked or reached by keyboard. Only the X account opens.
    At the launch moment the teaser removes itself (an open page unlocks without a reload), and after that
    this file does nothing, so it can stay in place until it is removed at leisure. */
 (function () {
@@ -32,9 +33,8 @@
   function svg(d) { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + d + '"/></svg>'; }
 
   var CSS =
-    'html.teaser-on, html.teaser-on body { overflow: hidden !important; }' +
-    '#teaser { position: fixed; inset: 0; z-index: 2147483000; display: grid; place-items: center; padding: 24px; overflow-x: hidden; overflow-y: auto;' +
-      ' background: rgba(255,255,255,.18); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); color: #1f1d1a; font-family: var(--font, "Almarai", system-ui, sans-serif); }' +
+    '#teaser { position: fixed; inset: 0; z-index: 2147483000; display: grid; place-items: center; padding: 24px; overflow: hidden; pointer-events: none;' +
+      ' background: rgba(255,255,255,.22); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); color: #1f1d1a; font-family: var(--font, "Almarai", system-ui, sans-serif); }' +
     '#teaser .t-card { width: min(520px, 100%); text-align: center; padding: 40px 16px; position: relative; animation: t-rise .9s cubic-bezier(.16,.84,.3,1) both; }' +
     '#teaser .t-card::before { content: ""; position: absolute; inset: -60px -120px; z-index: -1; pointer-events: none;' +
       ' background: radial-gradient(closest-side, rgba(255,255,255,.78), rgba(255,255,255,.45) 60%, rgba(255,255,255,0)); }' +
@@ -51,7 +51,7 @@
     '#teaser .t-lbl { display: block; font-size: 13px; color: rgba(31,29,26,.68); margin-top: 6px; }' +
     '#teaser .t-done { display: none; font-size: 20px; margin: 20px 0 4px; color: #7a5d17; }' +
     '#teaser .t-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; }' +
-    '#teaser .t-links a, #teaser .t-links span { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; position: relative; text-decoration: none; }' +
+    '#teaser .t-links a, #teaser .t-links span { pointer-events: auto; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; position: relative; text-decoration: none; }' +
     '#teaser .t-links svg { width: 18px; height: 18px; fill: currentColor; }' +
     '#teaser .t-links a { background: #1f1d1a; color: #fff; transition: background .2s, transform .2s; }' +
     '#teaser .t-links a:hover, #teaser .t-links a:focus-visible { background: #7a5d17; transform: translateY(-2px); outline: none; }' +
