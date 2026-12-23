@@ -15,11 +15,12 @@
   root.classList.add('teaser-on');
 
   var T = en
-    ? { kicker: 'Al-Ghazi Legal Group · Taif', title: 'Coming soon', day: 'Sunday', units: ['Days', 'Hours', 'Minutes', 'Seconds'],
-        timer: 'Countdown', accounts: 'Our accounts', x: 'Our account on X', soon: 'soon', note: 'Our other accounts open soon.', done: 'We are live',
+    ? { kicker: 'Al-Ghazi Legal Group · Taif', title: 'Coming soon', day: 'Sunday', units: [['Day', 'Days'], ['Hour', 'Hours'], ['Minute', 'Minutes'], ['Second', 'Seconds']],
+        timer: 'Countdown', accounts: 'Our accounts', x: 'Our account on X', soon: 'soon', note: 'Our digital accounts', done: 'We are live',
         names: ['Instagram', 'TikTok', 'Snapchat', 'LinkedIn', 'YouTube'] }
-    : { kicker: 'مجموعة الغازي القانونية · الطائف', title: 'قريباً', day: 'الأحد', units: ['يوم', 'ساعة', 'دقيقة', 'ثانية'],
-        timer: 'العد التنازلي', accounts: 'حساباتنا', x: 'حسابنا على X', soon: 'قريباً', note: 'بقية حساباتنا تُفتح قريباً.', done: 'انطلقنا',
+    : { kicker: 'مجموعة الغازي القانونية · الطائف', title: 'قريباً', day: 'الأحد', units: [['يوم', 'يومان', 'أيام', 'يوماً'], ['ساعة', 'ساعتان', 'ساعات', 'ساعة'],
+                 ['دقيقة', 'دقيقتان', 'دقائق', 'دقيقة'], ['ثانية', 'ثانيتان', 'ثوانٍ', 'ثانية']],
+        timer: 'العد التنازلي', accounts: 'حساباتنا', x: 'حسابنا على X', soon: 'قريباً', note: 'حساباتنا الرقمية', done: 'انطلقنا',
         names: ['إنستغرام', 'تيك توك', 'سناب شات', 'لينكدإن', 'يوتيوب'] };
 
   var ICONS = {
@@ -41,9 +42,9 @@
     '@keyframes t-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }' +
     '#teaser .t-logo { width: 96px; height: auto; display: block; margin: 0 auto 14px; }' +
     '#teaser .t-kicker { font-size: 14px; color: #7a5d17; margin: 0 0 6px; }' +
-    '#teaser .t-title { font-size: clamp(36px, 8vw, 48px); line-height: 1.2; margin: 0; font-weight: 700; color: #1f1d1a; }' +
-    '#teaser .t-date { margin: 6px 0 0; font-size: 16px; color: rgba(31,29,26,.68); }' +
-    '#teaser .t-date b { color: #1f1d1a; }' +
+    '#teaser .t-title { font-size: clamp(24px, 6.2vw, 40px); line-height: 1.3; margin: 0; font-weight: 700; color: #1f1d1a; }' +
+    '#teaser .t-sep { color: #7a5d17; font-weight: 400; margin: 0 .25em; }' +
+    '#teaser .t-when { white-space: nowrap; }' +
     '#teaser .t-count { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 20px 0 4px; }' +
     '#teaser .t-unit { padding: 2px 4px; }' +
     '#teaser .t-unit + .t-unit { border-inline-start: 1px solid rgba(122,93,23,.25); }' +
@@ -85,10 +86,10 @@
     '<div class="t-card">' +
       '<img class="t-logo" src="' + assets + 'img/logo-full.webp" alt="" width="548" height="413">' +
       '<p class="t-kicker">' + T.kicker + '</p>' +
-      '<h2 class="t-title" id="teaserTitle">' + T.title + '</h2>' +
-      '<p class="t-date">' + T.day + ' <b dir="ltr">27 / 12 / 2026</b></p>' +
+      '<h2 class="t-title" id="teaserTitle">' + T.title + '<span class="t-sep" aria-hidden="true">—</span>' +
+        '<span class="t-when">' + T.day + ' <span dir="ltr">27 / 12 / 2026</span></span></h2>' +
       '<div class="t-count" role="timer" aria-label="' + T.timer + '">' +
-        T.units.map(function (u) { return '<div class="t-unit"><span class="t-num">0</span><span class="t-lbl">' + u + '</span></div>'; }).join('') +
+        T.units.map(function (u) { return '<div class="t-unit"><span class="t-num">0</span><span class="t-lbl">' + u[0] + '</span></div>'; }).join('') +
       '</div>' +
       '<p class="t-done">' + T.done + '</p>' +
       '<nav class="t-links" aria-label="' + T.accounts + '">' +
@@ -113,12 +114,27 @@
     root.classList.remove('teaser-on');
   }
 
-  var nums;
+  // The word under a number follows it. Arabic: 1 (and 0) يوم, 2 يومان, 3-10 أيام, 11-99 يوماً (same for ساعة, دقيقة, ثانية).
+  // English: 1 Day, otherwise Days.
+  function word(i, n) {
+    var f = T.units[i];
+    if (en) return n === 1 ? f[0] : f[1];
+    var r = n % 100;
+    if (n === 2) return f[1];
+    if (r >= 3 && r <= 10) return f[2];
+    if (r >= 11) return f[3];
+    return f[0];
+  }
+
+  var nums, lbls;
   function tick() {
     var left = Math.max(0, LAUNCH - Date.now());
     var sec = Math.floor(left / 1000);
     var v = [Math.floor(sec / 86400), Math.floor(sec % 86400 / 3600), Math.floor(sec % 3600 / 60), sec % 60];
-    for (var i = 0; i < 4; i++) nums[i].textContent = digits(i ? String(v[i]).padStart(2, '0') : String(v[i]));
+    for (var i = 0; i < 4; i++) {
+      nums[i].textContent = digits(i ? String(v[i]).padStart(2, '0') : String(v[i]));
+      lbls[i].textContent = word(i, v[i]);
+    }
     if (!left) { unlock(); return; }
     setTimeout(tick, 1000 - (Date.now() % 1000));
   }
@@ -127,6 +143,7 @@
     document.body.appendChild(box);
     lock();
     nums = box.querySelectorAll('.t-num');
+    lbls = box.querySelectorAll('.t-lbl');
     tick();
     var x = box.querySelector('a');
     if (x) x.focus({ preventScroll: true });
