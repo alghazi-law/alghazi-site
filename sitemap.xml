@@ -127,6 +127,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/consultation/"/>
   </url>
   <url>
+    <loc>https://alghazi.sa/guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/guide/"/>
+  </url>
+  <url>
+    <loc>https://alghazi.sa/en/guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alghazi.sa/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alghazi.sa/guide/"/>
+  </url>
+  <url>
     <loc>https://alghazi.sa/faq/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="ar-SA" href="https://alghazi.sa/faq/"/>
