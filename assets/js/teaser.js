@@ -42,9 +42,9 @@
     '@keyframes t-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }' +
     '#teaser .t-logo { width: 96px; height: auto; display: block; margin: 0 auto 14px; }' +
     '#teaser .t-kicker { font-size: 14px; color: #7a5d17; margin: 0 0 6px; }' +
-    '#teaser .t-title { font-size: clamp(24px, 6.2vw, 40px); line-height: 1.3; margin: 0; font-weight: 700; color: #1f1d1a; }' +
-    '#teaser .t-sep { color: #7a5d17; font-weight: 400; margin: 0 .25em; }' +
-    '#teaser .t-when { white-space: nowrap; }' +
+    '#teaser .t-title { font-size: clamp(36px, 8vw, 48px); line-height: 1.2; margin: 0; font-weight: 700; color: #1f1d1a; }' +
+    '#teaser .t-date { margin: 6px 0 0; font-size: 16px; color: rgba(31,29,26,.68); }' +
+    '#teaser .t-date b { color: #1f1d1a; }' +
     '#teaser .t-count { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 20px 0 4px; }' +
     '#teaser .t-unit { padding: 2px 4px; }' +
     '#teaser .t-unit + .t-unit { border-inline-start: 1px solid rgba(122,93,23,.25); }' +
@@ -86,8 +86,8 @@
     '<div class="t-card">' +
       '<img class="t-logo" src="' + assets + 'img/logo-full.webp" alt="" width="548" height="413">' +
       '<p class="t-kicker">' + T.kicker + '</p>' +
-      '<h2 class="t-title" id="teaserTitle">' + T.title + '<span class="t-sep" aria-hidden="true">—</span>' +
-        '<span class="t-when">' + T.day + ' <span dir="ltr">27 / 12 / 2026</span></span></h2>' +
+      '<h2 class="t-title" id="teaserTitle">' + T.title + '</h2>' +
+      '<p class="t-date">' + T.day + ' <b dir="ltr">27 / 12 / 2026</b></p>' +
       '<div class="t-count" role="timer" aria-label="' + T.timer + '">' +
         T.units.map(function (u) { return '<div class="t-unit"><span class="t-num">0</span><span class="t-lbl">' + u[0] + '</span></div>'; }).join('') +
       '</div>' +
